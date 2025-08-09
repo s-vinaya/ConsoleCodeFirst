@@ -1,0 +1,142 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sakepuram\\OneDrive\\Desktop\\kanini_Backend\\CodeFirstDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9737B93D-5534-4A09-B58E-696C6B5257BC}|CodeFirstDemo.csproj|c:\\users\\sakepuram\\onedrive\\desktop\\kanini_backend\\codefirstdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9737B93D-5534-4A09-B58E-696C6B5257BC}|CodeFirstDemo.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9737B93D-5534-4A09-B58E-696C6B5257BC}|CodeFirstDemoConsole.csproj|c:\\users\\sakepuram\\onedrive\\desktop\\kanini_backend\\codefirstdemo\\codefirstdemoconsole.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9737B93D-5534-4A09-B58E-696C6B5257BC}|CodeFirstDemoConsole.csproj|solutionrelative:codefirstdemoconsole.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9737B93D-5534-4A09-B58E-696C6B5257BC}|CodeFirstDemo.csproj|c:\\users\\sakepuram\\onedrive\\desktop\\kanini_backend\\codefirstdemo\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9737B93D-5534-4A09-B58E-696C6B5257BC}|CodeFirstDemo.csproj|solutionrelative:appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sakepuram\\OneDrive\\Desktop\\kanini_Backend\\CodeFirstDemo\\Migrations\\20250806153215_AddDepartmentAndMarks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20250806153215_AddDepartmentAndMarks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9737B93D-5534-4A09-B58E-696C6B5257BC}|CodeFirstDemo.csproj|c:\\users\\sakepuram\\onedrive\\desktop\\kanini_backend\\codefirstdemo\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9737B93D-5534-4A09-B58E-696C6B5257BC}|CodeFirstDemo.csproj|solutionrelative:models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9737B93D-5534-4A09-B58E-696C6B5257BC}|CodeFirstDemo.csproj|c:\\users\\sakepuram\\onedrive\\desktop\\kanini_backend\\codefirstdemo\\migrations\\20250806152800_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9737B93D-5534-4A09-B58E-696C6B5257BC}|CodeFirstDemo.csproj|solutionrelative:migrations\\20250806152800_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CodeFirstDemoConsole.csproj",
+              "DocumentMoniker": "C:\\Users\\sakepuram\\OneDrive\\Desktop\\kanini_Backend\\CodeFirstDemo\\CodeFirstDemoConsole.csproj",
+              "RelativeDocumentMoniker": "CodeFirstDemoConsole.csproj",
+              "ToolTip": "C:\\Users\\sakepuram\\OneDrive\\Desktop\\kanini_Backend\\CodeFirstDemo\\CodeFirstDemoConsole.csproj",
+              "RelativeToolTip": "CodeFirstDemoConsole.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-06T15:21:13.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20250806153215_AddDepartmentAndMarks.cs",
+              "DocumentMoniker": "C:\\Users\\sakepuram\\OneDrive\\Desktop\\kanini_Backend\\CodeFirstDemo\\Migrations\\20250806153215_AddDepartmentAndMarks.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250806153215_AddDepartmentAndMarks.cs",
+              "ToolTip": "C:\\Users\\sakepuram\\OneDrive\\Desktop\\kanini_Backend\\CodeFirstDemo\\Migrations\\20250806153215_AddDepartmentAndMarks.cs",
+              "RelativeToolTip": "Migrations\\20250806153215_AddDepartmentAndMarks.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T15:32:15.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20250806152800_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\sakepuram\\OneDrive\\Desktop\\kanini_Backend\\CodeFirstDemo\\Migrations\\20250806152800_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250806152800_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\sakepuram\\OneDrive\\Desktop\\kanini_Backend\\CodeFirstDemo\\Migrations\\20250806152800_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20250806152800_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T15:28:01.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sakepuram\\OneDrive\\Desktop\\kanini_Backend\\CodeFirstDemo\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\sakepuram\\OneDrive\\Desktop\\kanini_Backend\\CodeFirstDemo\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T15:15:11.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\sakepuram\\OneDrive\\Desktop\\kanini_Backend\\CodeFirstDemo\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "Models\\Student.cs",
+              "ToolTip": "C:\\Users\\sakepuram\\OneDrive\\Desktop\\kanini_Backend\\CodeFirstDemo\\Models\\Student.cs",
+              "RelativeToolTip": "Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T15:19:19.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\sakepuram\\OneDrive\\Desktop\\kanini_Backend\\CodeFirstDemo\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "AppDbContext.cs",
+              "ToolTip": "C:\\Users\\sakepuram\\OneDrive\\Desktop\\kanini_Backend\\CodeFirstDemo\\AppDbContext.cs",
+              "RelativeToolTip": "AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T15:21:21.617Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
